@@ -1,0 +1,26 @@
+[
+    {
+        "merged": "com.superbrowser.wanneng.app-merged_res-28:/mipmap-anydpi-v26_ic_launcher.xml.flat",
+        "source": "com.superbrowser.wanneng.app-main-29:/mipmap-anydpi-v26/ic_launcher.xml"
+    },
+    {
+        "merged": "com.superbrowser.wanneng.app-merged_res-28:/layout_activity_main.xml.flat",
+        "source": "com.superbrowser.wanneng.app-main-29:/layout/activity_main.xml"
+    },
+    {
+        "merged": "com.superbrowser.wanneng.app-merged_res-28:/drawable_ic_launcher_background.xml.flat",
+        "source": "com.superbrowser.wanneng.app-main-29:/drawable/ic_launcher_background.xml"
+    },
+    {
+        "merged": "com.superbrowser.wanneng.app-merged_res-28:/mipmap-hdpi_ic_launcher.xml.flat",
+        "source": "com.superbrowser.wanneng.app-main-29:/mipmap-hdpi/ic_launcher.xml"
+    },
+    {
+        "merged": "com.superbrowser.wanneng.app-merged_res-28:/drawable_ic_launcher_foreground.xml.flat",
+        "source": "com.superbrowser.wanneng.app-main-29:/drawable/ic_launcher_foreground.xml"
+    },
+    {
+        "merged": "com.superbrowser.wanneng.app-merged_res-28:/drawable_progress_bar_color.xml.flat",
+        "source": "com.superbrowser.wanneng.app-main-29:/drawable/progress_bar_color.xml"
+    }
+]

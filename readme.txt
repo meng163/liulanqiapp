@@ -1,2 +1,2 @@
 首次进入输入域名，以后打开app直接进入域名对应的网站了。相当于兼容，服务器ip可能会换
-
+这个app是引入万能的url网址，只需要修改app/src/main/java/com/example/testapp/MainActivity.java这个文件下的TARGET_URL的url地址就行了

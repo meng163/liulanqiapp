@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- 无标题栏的全屏主题 -->
+    <style name="Theme.WannengBrowser" parent="Theme.AppCompat.Light.NoActionBar">
+    </style>
+</resources>
